@@ -13,7 +13,3 @@
    * 개발 시작
    - [x] 리눅스 도커 이미지 pull
    - [x] 리눅스 이미지 위에 MediaSOUP 데모 올리기
-
-### week 3 : 4/18 - 4/23
-   - [ ] mediasoup local 서버 기동을 위한 TLS 인증서 생성
-   - [ ] 발표 ppt 준비
